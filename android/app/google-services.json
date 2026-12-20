@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "667125964527",
+    "project_id": "fieldlog-3abcb",
+    "storage_bucket": "fieldlog-3abcb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:667125964527:android:d55ac601b32033edb9451a",
+        "android_client_info": {
+          "package_name": "com.example.field_log"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz1Y_hmePecKIzh3cPrBBvI8-2Pte9OLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
